@@ -18,6 +18,10 @@ Everyone can AI-generate something like this. My why is attached to my life. I'm
 
 I'm not just selling a product. I'm sharing a solution.
 
+## The framework
+
+**[The Systems Theory of Sustainable Human Capacity (STSHC)](https://sustainablehumancapacity.stitchverse.net/about.html)** — the theory underneath everything on this page. Human capacity is not a flat line: it varies — daily, seasonally, neurologically — and the systems built around people usually assume the opposite, an error the framework names the Flatline Fallacy. STSHC is the framework I built to name, model, and answer that variability, so the systems that follow from it are designed for how people actually function, not how institutions assume they do.
+
 ## The shelf — my methods
 
 Three works, written to be run by anyone, in plain durable text:
